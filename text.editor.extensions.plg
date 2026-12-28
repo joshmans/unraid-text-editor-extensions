@@ -29,7 +29,7 @@
 <!DOCTYPE PLUGIN [
 <!ENTITY name      "text.editor.extensions">
 <!ENTITY author    "shwa87">
-<!ENTITY version   "2026.09.25">
+<!ENTITY version   "2026.12.28">
 <!ENTITY launch    "Settings/TextEditorExtensions">
 <!ENTITY gitURL    "https://github.com/joshmans/unraid-text-editor-extensions">
 <!ENTITY pluginURL "https://raw.githubusercontent.com/joshmans/unraid-text-editor-extensions/main/text.editor.extensions.plg">
@@ -38,6 +38,9 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" launch="&launch;" pluginURL="&pluginURL;" icon="file-text-o" min="6.10" support="&gitURL;/issues">
 
 <CHANGES>
+###2026.12.28
+- The Plugins page now shows the plugin as Text Editor Extensions instead of text.editor.extensions.
+
 ###2026.09.25
 - Now published on GitHub (https://github.com/joshmans/unraid-text-editor-extensions): the plugin has a real update URL and support link instead of a placeholder. No other change.
 
@@ -306,6 +309,14 @@ echo " will open in its text editor."
 echo "-----------------------------------------------------------------"
 ]]>
 </INLINE>
+</FILE>
+
+<FILE Name="/usr/local/emhttp/plugins/&name;/README.md">
+<INLINE><![CDATA[
+**Text Editor Extensions**
+
+Choose which file extensions the built-in File Manager opens in its text editor.
+]]></INLINE>
 </FILE>
 
 <!-- Removal: delete the page, keep editor.cfg itself untouched -->
